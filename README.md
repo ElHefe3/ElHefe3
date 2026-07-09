@@ -4,7 +4,6 @@ Backend / full-stack software engineer from South Africa, currently focused on b
 
 I work mostly with TypeScript, React, Ruby on Rails, Go, PostgreSQL, and API-driven applications. I enjoy backend-heavy product work, but I am comfortable across the stack — from database modelling and service design to frontend implementation and deployment.
 
-
 ---
 
 ## About me
@@ -14,33 +13,6 @@ I work mostly with TypeScript, React, Ruby on Rails, Go, PostgreSQL, and API-dri
 * Comfortable working across existing codebases, refactoring legacy systems, and turning vague product requirements into working software
 * Currently exploring Go through small API and bot projects
 
----
-
-## Selected projects
-
-### [resume-api](https://github.com/ElHefe3/resume-api)
-
-A Go API that serves Markdown-based resume/profile content from a Nextcloud directory.
-
-It connects to Nextcloud over WebDAV, lists available Markdown files, fetches selected `.md` files, converts them to HTML, and serves them to a frontend. Built with Go, Gin, environment-based config, CORS, and simple token-based authorization.
-
-### [AngloLex](https://github.com/ElHefe3/AngloLex)
-
-A Discord bot for word discovery, definitions, etymology, and daily vocabulary posts.
-
-It registers slash commands for word-of-the-day, definitions, and finding a suitable word for a sentence. It uses Wordnik for word data and OpenAI for the sentence-to-word feature.
-
-### [wedcam-api](https://github.com/ElHefe3/wedcam-api)
-
-A Go API for a wedding photo upload flow.
-
-It creates upload accounts, generates QR codes, accepts token-based image uploads, tracks upload usage in SQLite, and uploads guest photos to Nextcloud.
-
-### [lightweight-express-typescript-template](https://github.com/ElHefe3/lightweight-express-typescript-template)
-
-A lightweight Express + TypeScript API template for quickly starting backend projects with a clean structure.
-
----
 
 ## Languages and tools
 
