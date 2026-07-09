@@ -98,11 +98,3 @@ A lightweight Express + TypeScript API template for quickly starting backend pro
 
 ![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ElHefe3\&theme=react-dark)
 
----
-
-## Connect
-
-* Resume: [resume.gjoberholzer.me](https://resume.gjoberholzer.me/)
-* GitHub: [github.com/ElHefe3](https://github.com/ElHefe3)
-
----
