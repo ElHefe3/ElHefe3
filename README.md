@@ -5,10 +5,6 @@ Backend / full-stack software engineer from South Africa, currently focused on b
 I work mostly with TypeScript, React, Ruby on Rails, Go, PostgreSQL, and API-driven applications. I enjoy backend-heavy product work, but I am comfortable across the stack — from database modelling and service design to frontend implementation and deployment.
 
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=ElHefe3&label=Profile%20views&color=0e75b6&style=flat" alt="ElHefe3 profile views" />
-</p>
-
 ---
 
 ## About me
@@ -85,16 +81,4 @@ A lightweight Express + TypeScript API template for quickly starting backend pro
 </p>
 
 ---
-
-## GitHub stats
-
-<p align="center">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=ElHefe3&show_icons=true&count_private=true&theme=react&hide_border=true" alt="ElHefe3 GitHub stats" />
-</p>
-
-<p align="center">
-  <img align="center" src="https://streak-stats.demolab.com/?user=ElHefe3&theme=react&hide_border=true" alt="ElHefe3 GitHub streak" />
-</p>
-
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ElHefe3\&theme=react-dark)
 
