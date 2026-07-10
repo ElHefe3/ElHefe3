@@ -1,6 +1,6 @@
 # Hi, I'm Kobus Oberholzer
 
-Backend / full-stack software engineer from South Africa, currently a hobbyist homelabber building a platform to simplify buildingh and deploying personal use applications for both learning and practical usecases.
+Backend / full-stack software engineer from South Africa, currently a hobbyist homelabber building a platform to simplify building and deploying personal use applications for both learning and practical usecases.
 
 I work mostly with TypeScript, React, Ruby on Rails, Go, PostgreSQL, and API-driven applications. I enjoy backend-heavy product work, but I am comfortable across the stack — from database modelling and service design to frontend implementation and deployment.
 
