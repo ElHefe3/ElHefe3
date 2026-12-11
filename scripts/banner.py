@@ -137,7 +137,7 @@ def build(at):
     sx, sy = sun_xy[-1]; mx, my = moon_xy[-1]
     return f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t d">
 <title id="t">Kobus Oberholzer</title>
-<desc id="d">Backend engineer who builds his own tools for a self-hosted home lab, mostly in Rust. Beside the name, the Lekker Skippie ship sails under the sky as it is right now in Pretoria ({at:%H:%M} SAST).</desc>
+<desc id="d">Backend engineer who builds his own tools for a self-hosted home lab, mostly in Rust. Beside the name, the Lekker Skippie ship sails under the sky as it is in Pretoria, updated every hour.</desc>
 <defs>
  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#14213d"/></linearGradient>
  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
@@ -167,7 +167,6 @@ def build(at):
   .sub{{font:400 20px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#9fb0c3}}
   .mono{{font:500 15px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}}
   .prompt{{fill:#2dd4bf}}.cmd{{fill:#e6edf3}}.ok{{fill:#4ade80}}
-  .clock{{font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#c9d4e1;opacity:.75}}
   @media (prefers-reduced-motion:no-preference){{
    .cursor{{animation:blink 1.1s steps(1) infinite}}
    .type{{animation:type 2.4s steps(33) .4s backwards}}
@@ -195,7 +194,6 @@ def build(at):
  <image x="{ox:.1f}" y="{oy:.1f}" width="{sw:.1f}" height="{sh:.1f}" href="data:image/webp;base64,{ship_b64}" xlink:href="data:image/webp;base64,{ship_b64}"/>
  <g mask="url(#scene)">{sea_front}</g>
  <rect width="{W}" height="{H}" fill="url(#grid)"/>
- <text x="{W-22}" y="{H-16}" text-anchor="end" class="clock">{at:%H:%M} SAST</text>
 </g>
 <rect x="48" y="44" width="6" height="96" rx="3" fill="url(#accent)"/>
 <text x="74" y="88" class="name">Kobus Oberholzer</text>
