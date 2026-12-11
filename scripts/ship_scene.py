@@ -142,7 +142,7 @@ def build(at):
         sd = ImageDraw.Draw(fr)
         for y in range(H):
             f = (y / (H-1)) ** 1.15
-            fade = 1.0 if y < H*0.42 else max(0.0, 1 - (y - H*0.42) / (H*0.50))
+            fade = min(1.0, y / (H*0.18)) if y < H*0.42 else max(0.0, 1 - (y - H*0.42) / (H*0.50))
             sd.line((0, y, W, y), fill=tuple(int(v) for v in lerp(top, bot, f)) + (int(255 * fade * fade * (3 - 2*fade)),))
         d = ImageDraw.Draw(fr)
         pulse = k % NF / NF * 2 * math.pi
@@ -168,8 +168,8 @@ def build(at):
         fr.alpha_composite(s2, (ox, oy))
         d = ImageDraw.Draw(fr)
         tc = (214, 222, 240, 215) if alt < 0 else (40, 52, 80, 215)
-        d.text((24, 40), at.strftime("%H:%M") + "  SAST", font=f_big, fill=tc)
-        d.text((24, 22), "my local time", font=f_small, fill=tc[:3] + (150,))
+        d.text((24, H//2 - 4), at.strftime("%H:%M") + "  SAST", font=f_big, fill=tc)
+        d.text((24, H//2 - 22), "my local time", font=f_small, fill=tc[:3] + (150,))
         out.append(fr)
     return out, dict(alt=round(alt, 1), clip=clip, age=round(age, 1), frames=len(out))
 
