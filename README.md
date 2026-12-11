@@ -7,7 +7,6 @@
 <p align="center">
   <img alt="Based in Pretoria, South Africa" src="https://img.shields.io/badge/Pretoria%2C%20South%20Africa-0b1220?style=flat-square&logo=googlemaps&logoColor=2dd4bf">
   <!-- resume:start -->
-  <a href="https://resume.gjoberholzer.me/"><img alt="Résumé" src="https://img.shields.io/badge/r%C3%A9sum%C3%A9-resume.gjoberholzer.me-2dd4bf?style=flat-square"></a>
   <!-- resume:end -->
   <a href="https://www.linkedin.com/in/kobus-oberholzer/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-kobus--oberholzer-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
 </p>
