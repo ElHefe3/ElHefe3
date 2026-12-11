@@ -1,16 +1,13 @@
 <!-- Profile README for github.com/ElHefe3. Images live in this repo under assets/. -->
 
 <p align="center">
-  <img src="assets/banner.svg" alt="Kobus Oberholzer. Backend engineer building his own tools for a self-hosted home lab." width="100%">
-</p>
-
-<p align="center">
-  <img src="assets/ship.svg" alt="My ship from Lekker Skippie, a naval game I am building, rendered in three.js. A sun and moon cross the sky with the real moon phase, stars appear at night, and the helm windows light up after dark. It redraws every hour and shows my local time." width="100%">
+  <img src="assets/banner.svg" alt="Kobus Oberholzer. Backend engineer building his own tools for a self-hosted home lab. Beside the name, my Lekker Skippie ship (rendered in three.js) sails under the sky as it is right now in Pretoria: sun, moon phase and stars follow the real time, updated every hour." width="100%">
 </p>
 
 <p align="center">
   <img alt="Based in Pretoria, South Africa" src="https://img.shields.io/badge/Pretoria%2C%20South%20Africa-0b1220?style=flat-square&logo=googlemaps&logoColor=2dd4bf">
-  <a href="https://resume.gjoberholzer.me/"><img alt="Résumé" src="https://img.shields.io/badge/r%C3%A9sum%C3%A9-resume.gjoberholzer.me-2dd4bf?style=flat-square"></a>
+  <!-- resume:start -->
+  <!-- resume:end -->
   <a href="https://www.linkedin.com/in/kobus-oberholzer/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-kobus--oberholzer-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
 </p>
 
