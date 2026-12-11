@@ -1,11 +1,11 @@
 name: Ship time of day
 
-# Shows the Lekker Skippie ship at the time of day it is in South Africa.
-# Eight renders live in assets/ship/ (00, 03, 06 ... 21). Every hour this copies
-# the latest one at or before the current Africa/Johannesburg hour to assets/ship.png.
+# Shows the Lekker Skippie ship (rendered with three.js) at the time of day it is in South Africa.
+# Six animated renders live in assets/ship/ (02, 06, 10, 14, 18, 22 Africa/Johannesburg).
+# Every 4 hours this copies the latest one at or before the current hour to assets/ship.webp.
 on:
   schedule:
-    - cron: "7 * * * *"
+    - cron: "7 0,4,8,12,16,20 * * *"   # 02:07, 06:07 ... 22:07 in Johannesburg (UTC+2)
   workflow_dispatch:
 
 permissions:
@@ -23,17 +23,17 @@ jobs:
       - name: Pick the image for the current hour
         run: |
           hour=$(TZ=Africa/Johannesburg date +%H)
-          bucket=$(printf "%02d" $(( (10#$hour / 3) * 3 )))
-          echo "Johannesburg hour $hour -> ship-$bucket.png"
-          cp "assets/ship/ship-$bucket.png" assets/ship.png
+          bucket=$(printf "%02d" $(( 2 + ( ( (10#$hour - 2 + 24) % 24 ) / 4 ) * 4 )))
+          echo "Johannesburg hour $hour -> ship-$bucket.webp"
+          cp "assets/ship/ship-$bucket.webp" assets/ship.webp
       - name: Commit only if it changed
         run: |
-          if git diff --quiet -- assets/ship.png; then
+          if git diff --quiet -- assets/ship.webp; then
             echo "No change."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/ship.png
+          git add assets/ship.webp
           git commit -m "Update ship for the time of day"
           git push

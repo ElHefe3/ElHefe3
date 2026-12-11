@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/ship.png" alt="My ship from Lekker Skippie, a naval game I am building, rendered by the game at the time of day it is now in South Africa." width="100%">
+  <img src="assets/ship.webp" alt="My ship from Lekker Skippie, a naval game I am building, rendered in three.js with smoke chunks rising from its funnel. Its lighting and lit helm windows follow the time of day in South Africa." width="45%">
 </p>
 
 <p align="center">
