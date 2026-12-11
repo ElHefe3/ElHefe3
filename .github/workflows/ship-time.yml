@@ -5,7 +5,7 @@ name: Ship scene
 # and the time in South Africa (SAST, UTC+2). Output: assets/banner.svg (the profile header, with the scene on its right)
 on:
   schedule:
-    - cron: "7 * * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
 
 permissions:
