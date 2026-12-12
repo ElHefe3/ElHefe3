@@ -24,14 +24,36 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pillow
-      - name: Draw the scene
-        run: python scripts/banner.py --out assets/banner.svg
-      - name: Show the résumé badge only while the site is up
-        run: python scripts/site_check.py
-      - name: Commit
+      - name: Refresh and publish the scene
+        shell: bash
         run: |
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/banner.svg README.md
-          git commit -m "Update ship scene" || exit 0
-          git push
+
+          # A human or another publisher may move main while we render.
+          # Regenerate from the latest main instead of rebasing generated files.
+          for attempt in 1 2 3; do
+            git fetch --no-tags origin refs/heads/main
+            base=$(git rev-parse FETCH_HEAD)
+            git checkout --detach "$base"
+            python scripts/banner.py --out assets/banner.svg
+            python scripts/site_check.py
+            git add -- assets/banner.svg README.md
+            if git diff --cached --quiet; then
+              echo "Profile is already current."
+              exit 0
+            fi
+            git commit -m "Update ship scene"
+            if git push origin HEAD:refs/heads/main; then
+              exit 0
+            fi
+            git fetch --no-tags origin refs/heads/main
+            if [ "$(git rev-parse FETCH_HEAD)" = "$base" ]; then
+              echo "::error::Push failed without a change to main. Check repository permissions and GitHub availability."
+              exit 1
+            fi
+            echo "main moved during rendering (attempt $attempt/3)."
+          done
+          echo "::error::Could not publish after three attempts because main kept moving."
+          exit 1
