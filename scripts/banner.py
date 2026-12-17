@@ -213,5 +213,11 @@ if __name__ == "__main__":
     a = ap.parse_args()
     at = dt.datetime.fromisoformat(a.at).replace(tzinfo=TZ) if a.at else dt.datetime.now(TZ)
     svg = build(at)
+    try:
+        from profile_birds import maybe_add_birds
+    except Exception as error:
+        print(f'Bird layer unavailable: {type(error).__name__}.')
+    else:
+        svg = maybe_add_birds(svg, at)
     open(a.out, "w", encoding="utf-8").write(svg)
     print(a.out, len(svg))
